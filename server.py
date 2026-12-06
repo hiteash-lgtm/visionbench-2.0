@@ -12,7 +12,7 @@ from vb import charts, extras, fixtures, providers, scenes, store  # noqa: E402
 STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 HOST = os.environ.get("HOST", "127.0.0.1")
 PORT = int(os.environ.get("PORT", "8090"))
-MIME = {".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml"}
+MIME = {".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png"}
 
 
 def load_env():
