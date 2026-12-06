@@ -1,0 +1,9 @@
+1440x960 overview: scrollWidth=1440/1440 active=overview
+1440x960 task-factory: scrollWidth=1440/1440 active=task-factory
+1440x960 image-studio: scrollWidth=1440/1440 active=image-studio
+1440x960 chart-builder: scrollWidth=1440/1440 active=chart-builder
+1440x960 comparison: scrollWidth=1440/1440 active=comparison
+1440x960 failures: scrollWidth=1440/1440 active=failures
+390x844 overview: scrollWidth=390/390
+390x844 chart-builder: scrollWidth=390/390
+Runtime exceptions: 0

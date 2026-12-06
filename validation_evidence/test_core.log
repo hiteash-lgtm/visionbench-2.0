@@ -1,0 +1,41 @@
+test_annotation_flow_and_invalidation (__main__.Benchmark) ... ok
+test_dataset_versioning_clone_and_bulk_import (__main__.Benchmark) ... ok
+test_live_requires_confirmation_and_connection (__main__.Benchmark) ... ok
+test_simulated_scores_and_three_failures (__main__.Benchmark) ... ok
+test_stale_approval_after_question_edit (__main__.Benchmark) ... ok
+test_stress_and_hva (__main__.Benchmark) ... ok
+test_timeout_fault_and_retry (__main__.Benchmark) ... ok
+test_unresolved_and_scanned_chart_require_human_review (__main__.Benchmark) ... ok
+test_all_five_chart_types_and_pixel_recompute (__main__.Charts) ... ok
+test_b2_full_workflow (__main__.Charts) ... ok
+test_bar_and_decimal_validation (__main__.Charts) ... ok
+test_clipped_labels_rejected (__main__.Charts) ... ok
+test_duplicate_maxima_rejected (__main__.Charts) ... ok
+test_malformed_and_missing (__main__.Charts) ... ok
+test_negative_values_supported_except_pie (__main__.Charts) ... ok
+test_random_valid_csvs (__main__.Charts) ... ok
+test_tampered_image_fails_validation (__main__.Charts) ... ok
+test_trend_ambiguous_rejected (__main__.Charts) ... ok
+test_jpeg_and_corrupt_upload_validation (__main__.ProviderAndUploads) ... ok
+test_outbound_spy_gemini_openai (__main__.ProviderAndUploads) ... ok
+test_payload_strips_png_text_metadata (__main__.ProviderAndUploads) ... ok
+test_unavailable_live_no_silent_mock (__main__.ProviderAndUploads) ... ok
+test_unseen_task_unavailable_without_seed (__main__.ProviderAndUploads) ... ok
+test_state_after_restart (__main__.Restart) ... ok
+test_1000_seeded_examples (__main__.Scenes) ... ok
+test_seed_0482_reproducible (__main__.Scenes) ... ok
+test_7_of_8_q5_may (__main__.Scorer) ... ok
+test_8_of_8 (__main__.Scorer) ... ok
+test_exact_not_substring (__main__.Scorer) ... ok
+test_mae (__main__.Scorer) ... ok
+test_no_completed_no_score (__main__.Scorer) ... ok
+test_timeout_visible (__main__.Scorer) ... ok
+test_units_yes_no_multiple_choice_and_tolerance (__main__.Scorer) ... ok
+test_b2_chart_and_all_routes_e2e (__main__.ServerRoutesE2E) ... ok
+test_random_charts_scenes_uploads_datasets_runs_hva_settings (__main__.ServerRoutesE2E) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 40.061s
+
+OK
+1000 scenes: generated+geometry-checked, 100 pixel-recounted, 20.3s

@@ -1,0 +1,25 @@
+test_mutant_01_chart_pixel_tampering (__main__.MutationTests)
+Mutant: swap peak point pixels in rendered PNG so March looks higher than May. ... ok
+test_mutant_02_clipped_and_overlapping_labels (__main__.MutationTests)
+Mutant: long colliding x-axis labels must be rejected by chart renderer. ... ok
+test_mutant_03_duplicate_maxima_tie (__main__.MutationTests)
+Mutant: two labels tied for highest value must be rejected for single-answer questions. ... ok
+test_mutant_04_scene_dropped_or_recolored_object (__main__.MutationTests)
+Mutant: erase one blue sphere in the rendered scene PNG and confirm pixel recount catches it. ... ok
+test_mutant_05_scorer_substring_exploit (__main__.MutationTests)
+Mutant: conversational or substring-padded answers must NEVER score as correct. ... ok
+test_mutant_06_scorer_tolerance_and_unit_violation (__main__.MutationTests)
+Mutant: off-by-epsilon beyond declared tolerance or mismatched units must fail. ... ok
+test_mutant_07_png_metadata_and_answer_leakage (__main__.MutationTests)
+Mutant: inject secret expected answer + CSV filename into PNG tEXt chunk and ensure stripped. ... ok
+test_mutant_08_stale_approval_bypass (__main__.MutationTests)
+Mutant: editing a verified chart cell must invalidate old approval and block approve(). ... ok
+test_mutant_09_unverified_upload_benchmark_bypass (__main__.MutationTests)
+Mutant: attempting to run a benchmark on an unreviewed uploaded photo must be rejected. ... ok
+test_mutant_10_live_provider_error_no_silent_mock (__main__.MutationTests)
+Mutant: HTTP 500 or network failure on live provider must raise ProviderError, never mock. ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.407s
+
+OK

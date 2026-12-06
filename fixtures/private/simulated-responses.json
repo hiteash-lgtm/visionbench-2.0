@@ -1,0 +1,22 @@
+{
+ "atlas": {
+  "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078|How many blue circles are there?": "2",
+  "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078|How many squares are there?": "2",
+  "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01|How many blue circles are there?": "1",
+  "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01|How many squares are there?": "3",
+  "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa|Which month had the most orders?": "March",
+  "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa|What is the absolute difference in orders between March and May?": "15",
+  "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379|Which month had the most orders?": "March",
+  "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379|What is the absolute difference in orders between March and May?": "1"
+ },
+ "nova": {
+  "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078|How many blue circles are there?": "2",
+  "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078|How many squares are there?": "2",
+  "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01|How many blue circles are there?": "1",
+  "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01|How many squares are there?": "2",
+  "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa|Which month had the most orders?": "March",
+  "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa|What is the absolute difference in orders between March and May?": "15",
+  "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379|Which month had the most orders?": "May",
+  "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379|What is the absolute difference in orders between March and May?": "2"
+ }
+}

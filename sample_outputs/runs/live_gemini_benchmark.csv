@@ -1,0 +1,65 @@
+model_id,item_id,image_hash,prompt,raw,normalised,expected,category,visual_type,status,verdict,latency_ms,error,simulated
+gemini-3.5-flash-lite,2,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,object counting,Images,completed,correct,1027,,0
+gemini-3.5-flash-lite,1,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,object counting,Images,completed,correct,1732,,0
+gemini-3.5-flash-lite,4,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",3,3,3,object counting,Images,completed,correct,2490,,0
+gemini-3.5-flash-lite,5,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",March,march,March,chart interpretation,Bar charts,completed,correct,1094,,0
+gemini-3.5-flash-lite,3,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",1,1,1,object counting,Images,completed,correct,4041,,0
+gemini-3.5-flash-lite,7,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",May,may,May,chart interpretation,Line graphs,completed,correct,1153,,0
+gemini-3.5-flash-lite,6,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",15,15,15,chart interpretation,Bar charts,completed,correct,1775,,0
+gemini-3.5-flash-lite,8,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",1,1,1,chart interpretation,Line graphs,completed,correct,1155,,0
+gemini-3.5-flash-lite,9,f16f0d5fe82b6fa0cc1c43713d1e47e6ec7b0027963ec768b022e5df3b556399,"How many blue spheres are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",3,3,3,object counting,Images,completed,correct,1756,,0
+gemini-3.5-flash-lite,10,5f2f951837afacfa97cf26a043d2b79f58b9f527bbb27ba8061477f648cd9f02,"How many red spheres are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",4,4,4,object counting,Images,completed,correct,1106,,0
+gemini-3.5-flash-lite,12,4c04ee0654554dfd8e657a468fb5eb9a3e3683a236b0d946d1588f03693621cd,"Which region had the highest retail?
+Answer the question about the image. Reply with only the final answer, no explanation.",East,east,East,chart interpretation,Other charts,completed,correct,1547,,0
+gemini-3.5-flash-lite,11,f739a47c8085e478f82c7c4721f292bb2b1b21dccedd3f8db074ba82a86ee4eb,"Which quarter had the lowest netmargin?
+Answer the question about the image. Reply with only the final answer, no explanation.",Q1,q1,Q1,chart interpretation,Bar charts,completed,correct,2690,,0
+gemini-3.5-flash-lite,13,590df1e215832d388f1d2a1dd897a00c202905f8db16285243d6f0892ac9e7a2,"Which segment had the highest share?
+Answer the question about the image. Reply with only the final answer, no explanation.",Cloud,cloud,Cloud,chart interpretation,Other charts,completed,correct,1126,,0
+gemini-3.5-flash-lite,14,ce1ed9f551bbb9a520785e4eea0df39d392c5333f2ff62edf32c6f069abece48,"Which point has the highest throughput?
+Answer the question about the image. Reply with only the final answer, no explanation.",B4,b4,B4,chart interpretation,Other charts,completed,correct,1144,,0
+gemini-3.5-flash-lite,15,8d4735991999910f6fccdfa672cbe1f8790295c3c72e9764958beddbf2a131e6,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",May,may,May,visual stress,Images,completed,correct,1038,,0
+gemini-3.5-flash-lite,16,3dc36e44590f521b5a78f671af3dc1db59086bf3bdc024aa8c0609bda85f7d48,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,visual stress,Images,completed,correct,1292,,0
+gemini-3.1-flash-lite,2,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,object counting,Images,completed,correct,977,,0
+gemini-3.1-flash-lite,1,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,object counting,Images,completed,correct,1715,,0
+gemini-3.1-flash-lite,3,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",1,1,1,object counting,Images,completed,correct,4085,,0
+gemini-3.1-flash-lite,4,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",3,3,3,object counting,Images,completed,correct,3124,,0
+gemini-3.1-flash-lite,6,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",15,15,15,chart interpretation,Bar charts,completed,correct,1403,,0
+gemini-3.1-flash-lite,7,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",May,may,May,chart interpretation,Line graphs,completed,correct,1278,,0
+gemini-3.1-flash-lite,8,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",1,1,1,chart interpretation,Line graphs,completed,correct,755,,0
+gemini-3.1-flash-lite,9,f16f0d5fe82b6fa0cc1c43713d1e47e6ec7b0027963ec768b022e5df3b556399,"How many blue spheres are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",3,3,3,object counting,Images,completed,correct,2650,,0
+gemini-3.1-flash-lite,5,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",March,march,March,chart interpretation,Bar charts,completed,correct,9879,,0
+gemini-3.1-flash-lite,11,f739a47c8085e478f82c7c4721f292bb2b1b21dccedd3f8db074ba82a86ee4eb,"Which quarter had the lowest netmargin?
+Answer the question about the image. Reply with only the final answer, no explanation.",Q1,q1,Q1,chart interpretation,Bar charts,completed,correct,1242,,0
+gemini-3.1-flash-lite,12,4c04ee0654554dfd8e657a468fb5eb9a3e3683a236b0d946d1588f03693621cd,"Which region had the highest retail?
+Answer the question about the image. Reply with only the final answer, no explanation.",East,east,East,chart interpretation,Other charts,completed,correct,2175,,0
+gemini-3.1-flash-lite,13,590df1e215832d388f1d2a1dd897a00c202905f8db16285243d6f0892ac9e7a2,"Which segment had the highest share?
+Answer the question about the image. Reply with only the final answer, no explanation.",Cloud,cloud,Cloud,chart interpretation,Other charts,completed,correct,3452,,0
+gemini-3.1-flash-lite,14,ce1ed9f551bbb9a520785e4eea0df39d392c5333f2ff62edf32c6f069abece48,"Which point has the highest throughput?
+Answer the question about the image. Reply with only the final answer, no explanation.",B4,b4,B4,chart interpretation,Other charts,completed,correct,1342,,0
+gemini-3.1-flash-lite,15,8d4735991999910f6fccdfa672cbe1f8790295c3c72e9764958beddbf2a131e6,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",May,may,May,visual stress,Images,completed,correct,1070,,0
+gemini-3.1-flash-lite,16,3dc36e44590f521b5a78f671af3dc1db59086bf3bdc024aa8c0609bda85f7d48,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,visual stress,Images,completed,correct,832,,0
+gemini-3.1-flash-lite,10,5f2f951837afacfa97cf26a043d2b79f58b9f527bbb27ba8061477f648cd9f02,"How many red spheres are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",4,4,4,object counting,Images,completed,correct,30190,,0

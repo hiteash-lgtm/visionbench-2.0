@@ -1,0 +1,13 @@
+services:
+  visionbench:
+    build: .
+    ports:
+      - "8090:8090"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8090
+    # Uncomment to pass local API keys without copying .env into the image:
+    # env_file:
+    #   - .env
+    volumes:
+      - ./data:/app/data

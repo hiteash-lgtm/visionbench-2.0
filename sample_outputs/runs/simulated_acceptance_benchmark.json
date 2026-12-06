@@ -1,0 +1,774 @@
+{
+  "benchmark": "Visual basics Simulated Acceptance Baseline (Offline)",
+  "simulated": true,
+  "models": [
+    "atlas",
+    "nova"
+  ],
+  "summaries": {
+    "atlas": {
+      "planned": 8,
+      "completed": 8,
+      "correct": 7,
+      "invalid": 0,
+      "timeouts": 0,
+      "provider_errors": 0,
+      "skipped": 0,
+      "coverage": 1.0,
+      "accuracy": 0.875,
+      "mean_latency_ms": 120.125,
+      "mae": 0.0,
+      "mae_n": 6,
+      "by_category": {
+        "chart interpretation": {
+          "planned": 4,
+          "completed": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        },
+        "object counting": {
+          "planned": 4,
+          "completed": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        }
+      },
+      "by_visual_type": {
+        "Line graphs": {
+          "planned": 2,
+          "completed": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "Bar charts": {
+          "planned": 2,
+          "completed": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "Images": {
+          "planned": 4,
+          "completed": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        }
+      },
+      "simulated": true
+    },
+    "nova": {
+      "planned": 8,
+      "completed": 8,
+      "correct": 6,
+      "invalid": 0,
+      "timeouts": 0,
+      "provider_errors": 0,
+      "skipped": 0,
+      "coverage": 1.0,
+      "accuracy": 0.75,
+      "mean_latency_ms": 120.125,
+      "mae": 0.3333333333333333,
+      "mae_n": 6,
+      "by_category": {
+        "chart interpretation": {
+          "planned": 4,
+          "completed": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        },
+        "object counting": {
+          "planned": 4,
+          "completed": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        }
+      },
+      "by_visual_type": {
+        "Line graphs": {
+          "planned": 2,
+          "completed": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "Bar charts": {
+          "planned": 2,
+          "completed": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "Images": {
+          "planned": 4,
+          "completed": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        }
+      },
+      "simulated": true
+    }
+  },
+  "comparison": {
+    "matched": 8,
+    "excluded": 0,
+    "atlas": 0.875,
+    "nova": 0.75,
+    "atlas_simulated": true,
+    "nova_simulated": true,
+    "mixed_modes": false,
+    "by_visual_type": {
+      "Line graphs": {
+        "count": 2,
+        "atlas": 0.5,
+        "nova": 0.5
+      },
+      "Bar charts": {
+        "count": 2,
+        "atlas": 1.0,
+        "nova": 1.0
+      },
+      "Images": {
+        "count": 4,
+        "atlas": 1.0,
+        "nova": 0.75
+      }
+    },
+    "rows": [
+      {
+        "item_id": 8,
+        "question": "What is the absolute difference in orders between March and May?",
+        "visual_type": "Line graphs",
+        "category": "chart interpretation",
+        "expected": "1",
+        "atlas": "1",
+        "nova": "2",
+        "atlas_verdict": "correct",
+        "nova_verdict": "wrong"
+      },
+      {
+        "item_id": 7,
+        "question": "Which month had the most orders?",
+        "visual_type": "Line graphs",
+        "category": "chart interpretation",
+        "expected": "May",
+        "atlas": "March",
+        "nova": "May",
+        "atlas_verdict": "wrong",
+        "nova_verdict": "correct"
+      },
+      {
+        "item_id": 6,
+        "question": "What is the absolute difference in orders between March and May?",
+        "visual_type": "Bar charts",
+        "category": "chart interpretation",
+        "expected": "15",
+        "atlas": "15",
+        "nova": "15",
+        "atlas_verdict": "correct",
+        "nova_verdict": "correct"
+      },
+      {
+        "item_id": 5,
+        "question": "Which month had the most orders?",
+        "visual_type": "Bar charts",
+        "category": "chart interpretation",
+        "expected": "March",
+        "atlas": "March",
+        "nova": "March",
+        "atlas_verdict": "correct",
+        "nova_verdict": "correct"
+      },
+      {
+        "item_id": 4,
+        "question": "How many squares are there?",
+        "visual_type": "Images",
+        "category": "object counting",
+        "expected": "3",
+        "atlas": "3",
+        "nova": "2",
+        "atlas_verdict": "correct",
+        "nova_verdict": "wrong"
+      },
+      {
+        "item_id": 3,
+        "question": "How many blue circles are there?",
+        "visual_type": "Images",
+        "category": "object counting",
+        "expected": "1",
+        "atlas": "1",
+        "nova": "1",
+        "atlas_verdict": "correct",
+        "nova_verdict": "correct"
+      },
+      {
+        "item_id": 2,
+        "question": "How many squares are there?",
+        "visual_type": "Images",
+        "category": "object counting",
+        "expected": "2",
+        "atlas": "2",
+        "nova": "2",
+        "atlas_verdict": "correct",
+        "nova_verdict": "correct"
+      },
+      {
+        "item_id": 1,
+        "question": "How many blue circles are there?",
+        "visual_type": "Images",
+        "category": "object counting",
+        "expected": "2",
+        "atlas": "2",
+        "nova": "2",
+        "atlas_verdict": "correct",
+        "nova_verdict": "correct"
+      }
+    ],
+    "differences": [
+      {
+        "item_id": 8,
+        "question": "What is the absolute difference in orders between March and May?",
+        "visual_type": "Line graphs",
+        "category": "chart interpretation",
+        "expected": "1",
+        "atlas": "1",
+        "nova": "2",
+        "atlas_verdict": "correct",
+        "nova_verdict": "wrong"
+      },
+      {
+        "item_id": 7,
+        "question": "Which month had the most orders?",
+        "visual_type": "Line graphs",
+        "category": "chart interpretation",
+        "expected": "May",
+        "atlas": "March",
+        "nova": "May",
+        "atlas_verdict": "wrong",
+        "nova_verdict": "correct"
+      },
+      {
+        "item_id": 4,
+        "question": "How many squares are there?",
+        "visual_type": "Images",
+        "category": "object counting",
+        "expected": "3",
+        "atlas": "3",
+        "nova": "2",
+        "atlas_verdict": "correct",
+        "nova_verdict": "wrong"
+      }
+    ]
+  },
+  "failures": {
+    "groups": [
+      {
+        "difference": "Number too high by 1",
+        "cases": [
+          {
+            "item_id": 8,
+            "model": "nova",
+            "simulated": true,
+            "expected": "1",
+            "response": "2",
+            "category": "chart interpretation",
+            "question": "What is the absolute difference in orders between March and May?",
+            "visual_label": "Q8 B2",
+            "dataset": "Visual basics",
+            "kind": "chart",
+            "image_url": "/api/items/8/image",
+            "difference": "Number too high by 1",
+            "short_diff": "Overcount by 1",
+            "source_rows": [
+              {
+                "label": "January",
+                "value": 40
+              },
+              {
+                "label": "February",
+                "value": 65
+              },
+              {
+                "label": "March",
+                "value": 74
+              },
+              {
+                "label": "April",
+                "value": 55
+              },
+              {
+                "label": "May",
+                "value": 75
+              }
+            ],
+            "rule": "|March - May| (Orders)"
+          }
+        ]
+      },
+      {
+        "difference": "Different label than the key",
+        "cases": [
+          {
+            "item_id": 7,
+            "model": "atlas",
+            "simulated": true,
+            "expected": "May",
+            "response": "March",
+            "category": "chart interpretation",
+            "question": "Which month had the most orders?",
+            "visual_label": "Q7 B2",
+            "dataset": "Visual basics",
+            "kind": "chart",
+            "image_url": "/api/items/7/image",
+            "difference": "Different label than the key",
+            "short_diff": "Wrong label",
+            "source_rows": [
+              {
+                "label": "January",
+                "value": 40
+              },
+              {
+                "label": "February",
+                "value": 65
+              },
+              {
+                "label": "March",
+                "value": 74
+              },
+              {
+                "label": "April",
+                "value": 55
+              },
+              {
+                "label": "May",
+                "value": 75
+              }
+            ],
+            "rule": "maximum of Orders"
+          }
+        ]
+      },
+      {
+        "difference": "Number too low by 1",
+        "cases": [
+          {
+            "item_id": 4,
+            "model": "nova",
+            "simulated": true,
+            "expected": "3",
+            "response": "2",
+            "category": "object counting",
+            "question": "How many squares are there?",
+            "visual_label": "Q4 A2",
+            "dataset": "Visual basics",
+            "kind": "fixture",
+            "image_url": "/api/items/4/image",
+            "difference": "Number too low by 1",
+            "short_diff": "Undercount by 1",
+            "source_rows": [],
+            "rule": "reviewed labels (acceptance fixture)"
+          }
+        ]
+      }
+    ],
+    "technical": []
+  },
+  "results": [
+    {
+      "id": 1,
+      "run_id": 1,
+      "item_id": 8,
+      "model": "atlas",
+      "image_hash": "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "What is the absolute difference in orders between March and May?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "1",
+      "normalised": "1",
+      "expected": "1",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Line graphs",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 1.0,
+      "latency_ms": 120,
+      "ts": 1796553540.5530849,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 2,
+      "run_id": 1,
+      "item_id": 8,
+      "model": "nova",
+      "image_hash": "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "What is the absolute difference in orders between March and May?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "2",
+      "normalised": "2",
+      "expected": "1",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Line graphs",
+      "unit": "",
+      "status": "completed",
+      "verdict": "wrong",
+      "parsed": 2.0,
+      "latency_ms": 120,
+      "ts": 1796553540.553153,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 3,
+      "run_id": 1,
+      "item_id": 7,
+      "model": "nova",
+      "image_hash": "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "Which month had the most orders?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "May",
+      "normalised": "may",
+      "expected": "May",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Line graphs",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": "may",
+      "latency_ms": 120,
+      "ts": 1796553540.5572622,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 4,
+      "run_id": 1,
+      "item_id": 6,
+      "model": "atlas",
+      "image_hash": "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "What is the absolute difference in orders between March and May?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "15",
+      "normalised": "15",
+      "expected": "15",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Bar charts",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 15.0,
+      "latency_ms": 121,
+      "ts": 1796553540.558839,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 5,
+      "run_id": 1,
+      "item_id": 7,
+      "model": "atlas",
+      "image_hash": "893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "Which month had the most orders?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "March",
+      "normalised": "march",
+      "expected": "May",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Line graphs",
+      "unit": "",
+      "status": "completed",
+      "verdict": "wrong",
+      "parsed": "march",
+      "latency_ms": 120,
+      "ts": 1796553540.55891,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 6,
+      "run_id": 1,
+      "item_id": 5,
+      "model": "atlas",
+      "image_hash": "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "Which month had the most orders?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "March",
+      "normalised": "march",
+      "expected": "March",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Bar charts",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": "march",
+      "latency_ms": 120,
+      "ts": 1796553540.562538,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 7,
+      "run_id": 1,
+      "item_id": 6,
+      "model": "nova",
+      "image_hash": "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "What is the absolute difference in orders between March and May?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "15",
+      "normalised": "15",
+      "expected": "15",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Bar charts",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 15.0,
+      "latency_ms": 120,
+      "ts": 1796553540.5644329,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 8,
+      "run_id": 1,
+      "item_id": 5,
+      "model": "nova",
+      "image_hash": "f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "Which month had the most orders?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "March",
+      "normalised": "march",
+      "expected": "March",
+      "rule": "exact normalised match",
+      "category": "chart interpretation",
+      "visual_type": "Bar charts",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": "march",
+      "latency_ms": 121,
+      "ts": 1796553540.564474,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 9,
+      "run_id": 1,
+      "item_id": 4,
+      "model": "atlas",
+      "image_hash": "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many squares are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "3",
+      "normalised": "3",
+      "expected": "3",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 3.0,
+      "latency_ms": 120,
+      "ts": 1796553540.5689752,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 10,
+      "run_id": 1,
+      "item_id": 4,
+      "model": "nova",
+      "image_hash": "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many squares are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "2",
+      "normalised": "2",
+      "expected": "3",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "wrong",
+      "parsed": 2.0,
+      "latency_ms": 120,
+      "ts": 1796553540.572575,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 11,
+      "run_id": 1,
+      "item_id": 3,
+      "model": "atlas",
+      "image_hash": "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many blue circles are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "1",
+      "normalised": "1",
+      "expected": "1",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 1.0,
+      "latency_ms": 120,
+      "ts": 1796553540.575819,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 12,
+      "run_id": 1,
+      "item_id": 3,
+      "model": "nova",
+      "image_hash": "de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many blue circles are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "1",
+      "normalised": "1",
+      "expected": "1",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 1.0,
+      "latency_ms": 120,
+      "ts": 1796553540.5792918,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 13,
+      "run_id": 1,
+      "item_id": 2,
+      "model": "nova",
+      "image_hash": "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many squares are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "2",
+      "normalised": "2",
+      "expected": "2",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 2.0,
+      "latency_ms": 120,
+      "ts": 1796553540.583136,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 14,
+      "run_id": 1,
+      "item_id": 1,
+      "model": "atlas",
+      "image_hash": "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many blue circles are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "2",
+      "normalised": "2",
+      "expected": "2",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 2.0,
+      "latency_ms": 120,
+      "ts": 1796553540.583513,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 15,
+      "run_id": 1,
+      "item_id": 2,
+      "model": "atlas",
+      "image_hash": "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many squares are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "2",
+      "normalised": "2",
+      "expected": "2",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 2.0,
+      "latency_ms": 120,
+      "ts": 1796553540.584718,
+      "error": null,
+      "simulated": 1
+    },
+    {
+      "id": 16,
+      "run_id": 1,
+      "item_id": 1,
+      "model": "nova",
+      "image_hash": "e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078",
+      "source_revision": 1,
+      "seed": null,
+      "model_version": null,
+      "prompt": "How many blue circles are there?\nAnswer the question about the image. Reply with only the final answer, no explanation.",
+      "raw": "2",
+      "normalised": "2",
+      "expected": "2",
+      "rule": "exact normalised match",
+      "category": "object counting",
+      "visual_type": "Images",
+      "unit": "",
+      "status": "completed",
+      "verdict": "correct",
+      "parsed": 2.0,
+      "latency_ms": 120,
+      "ts": 1796553540.586875,
+      "error": null,
+      "simulated": 1
+    }
+  ]
+}

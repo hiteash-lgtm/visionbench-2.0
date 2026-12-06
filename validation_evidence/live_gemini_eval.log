@@ -1,0 +1,6 @@
+Live Gemini ready (default=gemini-3.5-flash-lite, supported=['gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-3.1-flash-lite'])
+Prepared 16 verified Track 2 benchmark tasks.
+Simulated baseline: {'atlas': '7/8', 'nova': '6/8'}
+Live gemini-3.5-flash-lite: correct=16/16 (100.0%), coverage=100.0%, timeouts=0, errors=0, mean_ms=1635, mae=0.0
+Live gemini-3.1-flash-lite: correct=16/16 (100.0%), coverage=100.0%, timeouts=0, errors=0, mean_ms=4136, mae=0.0
+Exported sample_outputs/tasks and sample_outputs/runs successfully.

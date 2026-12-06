@@ -1,0 +1,13 @@
+# VisionBench 2.0 — Five-Minute Demo Script
+
+Open `http://127.0.0.1:8091` (or `http://127.0.0.1:8090` if launched via `./app/start.sh`).
+
+1. **Overview (`01`)** — Note the **Simulated mode** indicator in the top bar and confirm simulated runs are clearly labelled and kept separate from live metrics.
+2. **Chart Builder (`04`)** — Click **Load B2.csv** → **Map columns & options** → choose **Line graph** and **Highest** → **Render chart**. Confirm the computed answer is **May** (75 > 74).
+3. **Verification Studio (`07`)** — Click **Verify answer** (or **07 Verification Studio**) → **Run verification** (source calculation + rendered pixel bounds/labels + pixel recomputation all pass) → **Approve & lock**.
+4. **Dataset Library (`05`) & Playground (`08`)** — In **Dataset Library**, click **Import dataset +** → **Import Visual basics**. Select **Q7 B2**, open **Playground**, choose **Atlas (simulated)**, and click **Run question**: Atlas answers **March** (**Simulated**), marked **Incorrect**, alongside the exact source values (`March: 74`, `May: 75`).
+5. **Approval Invalidation (`04`)** — Return to **Chart Builder**, select your B2 chart, edit **March** from `74` to `80`. Confirm the chart re-renders immediately, the earlier approval is invalidated (`draft`), and the new computed answer becomes **March**. Re-verify and approve in **Verification Studio**.
+6. **Task Factory (`02`)** — Open **Task Factory**, click **Preset 0482 (3 blue, 2 purple, 2 orange)**, and confirm the seeded scene renders with 3 blue spheres, 2 purple spheres, and 2 orange squares and computes the count before rendering.
+7. **Image Studio (`03`)** — Upload a PNG/JPEG/WebP, draw two rectangles on the canvas, label both `blue circle`, click **Count regions** → answer resolves to `2` with reviewer-only overlays kept separate from model input.
+8. **Benchmark Studio (`09`), Model Comparison (`10`), Failure Analysis (`11`), Test History (`12`)** — Run **Calculate plan** (16 evaluations, 0 live) on **Visual basics / v1** with Atlas + Nova → **Start benchmark**. Inspect **Model Comparison** (Atlas 87.5%, Nova 75%), **Failure Analysis** (3 errors grouped by observed difference, with **View source** linking back to Chart Builder), and **Test History** (**CSV** / **JSON** export and **Retry failed**).
+9. **Visual Stress Lab (`13`), Human vs AI (`14`), Settings (`15`), Documentation (`16`)** — Preview **Contrast 0.4** in Stress Lab, lock & reveal an answer in Human vs AI, check **Settings** (no API keys stored or shown; test unavailable Gemini error without silent mock fallback), and browse **Documentation**.

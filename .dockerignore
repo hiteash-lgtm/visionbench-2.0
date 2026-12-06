@@ -1,0 +1,10 @@
+.env
+.git
+.gitignore
+data/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Hackathon requirements/
+fixtures/private/.build-meta.json

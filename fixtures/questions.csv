@@ -1,0 +1,9 @@
+id,image,question,category
+Q1,A1.png,How many blue circles are there?,object counting
+Q2,A1.png,How many squares are there?,object counting
+Q3,A2.png,How many blue circles are there?,object counting
+Q4,A2.png,How many squares are there?,object counting
+Q5,B1.png,Which month had the most orders?,chart interpretation
+Q6,B1.png,What is the absolute difference in orders between March and May?,chart interpretation
+Q7,B2.png,Which month had the most orders?,chart interpretation
+Q8,B2.png,What is the absolute difference in orders between March and May?,chart interpretation

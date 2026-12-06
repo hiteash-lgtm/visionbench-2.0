@@ -1,0 +1,33 @@
+run_id,item_id,model,simulated,image_hash,source_revision,seed,model_version,prompt,raw,normalised,expected,rule,category,visual_type,status,verdict,latency_ms,ts,error
+1,8,atlas,1,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,1,,,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",1,1,1,exact normalised match,chart interpretation,Line graphs,completed,correct,120,1796553540.5530849,
+1,8,nova,1,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,1,,,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,1,exact normalised match,chart interpretation,Line graphs,completed,wrong,120,1796553540.553153,
+1,7,nova,1,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,1,,,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",May,may,May,exact normalised match,chart interpretation,Line graphs,completed,correct,120,1796553540.5572622,
+1,6,atlas,1,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,1,,,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",15,15,15,exact normalised match,chart interpretation,Bar charts,completed,correct,121,1796553540.558839,
+1,7,atlas,1,893b1e4b7b158820c01fa3298139f6d5311445fddbc99eaa72ea4a8c05a37379,1,,,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",March,march,May,exact normalised match,chart interpretation,Line graphs,completed,wrong,120,1796553540.55891,
+1,5,atlas,1,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,1,,,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",March,march,March,exact normalised match,chart interpretation,Bar charts,completed,correct,120,1796553540.562538,
+1,6,nova,1,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,1,,,"What is the absolute difference in orders between March and May?
+Answer the question about the image. Reply with only the final answer, no explanation.",15,15,15,exact normalised match,chart interpretation,Bar charts,completed,correct,120,1796553540.5644329,
+1,5,nova,1,f066f48f54f776d783347e61113a4c24a4724f5248cb91f3755baefafa27abfa,1,,,"Which month had the most orders?
+Answer the question about the image. Reply with only the final answer, no explanation.",March,march,March,exact normalised match,chart interpretation,Bar charts,completed,correct,121,1796553540.564474,
+1,4,atlas,1,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,1,,,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",3,3,3,exact normalised match,object counting,Images,completed,correct,120,1796553540.5689752,
+1,4,nova,1,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,1,,,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,3,exact normalised match,object counting,Images,completed,wrong,120,1796553540.572575,
+1,3,atlas,1,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,1,,,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",1,1,1,exact normalised match,object counting,Images,completed,correct,120,1796553540.575819,
+1,3,nova,1,de146131bfebbaa139f2d20c7a9a9c28302a634d30cb50a05f704c8e6fbc9a01,1,,,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",1,1,1,exact normalised match,object counting,Images,completed,correct,120,1796553540.5792918,
+1,2,nova,1,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,1,,,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,exact normalised match,object counting,Images,completed,correct,120,1796553540.583136,
+1,1,atlas,1,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,1,,,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,exact normalised match,object counting,Images,completed,correct,120,1796553540.583513,
+1,2,atlas,1,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,1,,,"How many squares are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,exact normalised match,object counting,Images,completed,correct,120,1796553540.584718,
+1,1,nova,1,e35a4ad49bb4b6fefaea2cf4da7b4c4bbf7bb6ad74ebd39e79b8cc94a6be6078,1,,,"How many blue circles are there?
+Answer the question about the image. Reply with only the final answer, no explanation.",2,2,2,exact normalised match,object counting,Images,completed,correct,120,1796553540.586875,
