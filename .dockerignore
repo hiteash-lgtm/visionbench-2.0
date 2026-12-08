@@ -8,3 +8,5 @@ __pycache__/
 .DS_Store
 Hackathon requirements/
 fixtures/private/.build-meta.json
+*.pptx
+*.pdf
