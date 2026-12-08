@@ -2,6 +2,7 @@
 import json
 import os
 import sys
+import time
 import traceback
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
@@ -252,7 +253,8 @@ class H(BaseHTTPRequestHandler):
         for k, v in (extra or {}).items():
             self.send_header(k, v)
         self.end_headers()
-        self.wfile.write(data)
+        if self.command != "HEAD":
+            self.wfile.write(data)
 
     def _handle(self, method):
         u = urlparse(self.path)
@@ -282,13 +284,60 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         self._handle("GET")
 
+    def do_HEAD(self):
+        self._handle("GET")
+
     def do_POST(self):
         self._handle("POST")
+
+
+def _verify_and_approve(item_id):
+    rep = store.verify(item_id)
+    if rep.get("ok"):
+        store.approve(item_id)
+    return item_id
+
+
+def bootstrap_demo_data():
+    """Populate verified starter items and a baseline simulated run on fresh cloud databases."""
+    if os.environ.get("VB_AUTO_SEED", "1") == "0":
+        return
+    try:
+        cnt = store.q("SELECT COUNT(*) AS n FROM items", one=True)
+        if cnt and cnt["n"] > 0:
+            return
+        store.import_fixtures("Visual basics")
+        vb_ids = [r["id"] for r in store.list_items(dataset="Visual basics")]
+        ds = "Track2 Showcase"
+        store.create_dataset(ds, "Pre-verified seeded scene and advanced charts ready for evaluation")
+        s1 = store.make_scene_item("0482", "easy", ["blue", "purple", "orange"], "0482", 0, ds)
+        _verify_and_approve(s1["id"])
+        c_grp = store.make_chart_item(
+            "Region,Online,Retail\nNorth,42,38\nSouth,61,54\nEast,49,68\nWest,55,44\n",
+            "Region", "Online", "grouped_bar", "Sales by Channel", "max_label", {"series": 1}, ds,
+            value_cols=["Online", "Retail"],
+        )
+        _verify_and_approve(c_grp["id"])
+        c_neg = store.make_chart_item(
+            "Quarter,NetMargin\nQ1,-12\nQ2,18\nQ3,27\nQ4,-4\n",
+            "Quarter", "NetMargin", "bar", "Quarterly Net Margin", "min_label", {}, ds,
+        )
+        _verify_and_approve(c_neg["id"])
+        if vb_ids:
+            rid = store.start_run(vb_ids, ["atlas", "nova"], "Simulated Baseline (Visual basics)", 2, 15, False)
+            t0 = time.time()
+            while time.time() - t0 < 10:
+                if (store.get_run(rid) or {}).get("status") != "running":
+                    break
+                time.sleep(0.1)
+    except Exception as exc:
+        sys.stderr.write(f"bootstrap_demo_data skipped: {exc}\n")
 
 
 def main():
     load_env()
     store.init()
+    bootstrap_demo_data()
     srv = ThreadingHTTPServer((HOST, PORT), H)
     print(f"VisionBench running at http://{HOST}:{PORT}")
     srv.serve_forever()

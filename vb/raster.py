@@ -1,4 +1,5 @@
 """Pure-Python raster canvas, mixed-case bitmap font, PNG encode/decode, full image validation and metadata stripping."""
+import io
 import os
 import struct
 import subprocess
@@ -339,20 +340,31 @@ def png_info(data):
 
 
 def _sips_to_png(data, ext):
-    """Transcode image bytes to PNG using macOS sips; raises ValueError if decode fails."""
-    if not os.path.exists("/usr/bin/sips"):
+    """Transcode image bytes to PNG using macOS sips or optional Pillow on Linux; raises ValueError on failure."""
+    if os.path.exists("/usr/bin/sips"):
+        with tempfile.TemporaryDirectory() as td:
+            src = os.path.join(td, f"in.{ext}")
+            dst = os.path.join(td, "out.png")
+            with open(src, "wb") as f:
+                f.write(data)
+            res = subprocess.run(["/usr/bin/sips", "-s", "format", "png", src, "--out", dst],
+                                 capture_output=True, text=True, timeout=10)
+            if res.returncode != 0 or not os.path.isfile(dst):
+                raise ValueError("Image file could not be decoded.")
+            with open(dst, "rb") as f:
+                return f.read()
+    try:
+        from PIL import Image
+    except ImportError:
         return None
-    with tempfile.TemporaryDirectory() as td:
-        src = os.path.join(td, f"in.{ext}")
-        dst = os.path.join(td, "out.png")
-        with open(src, "wb") as f:
-            f.write(data)
-        res = subprocess.run(["/usr/bin/sips", "-s", "format", "png", src, "--out", dst],
-                             capture_output=True, text=True, timeout=10)
-        if res.returncode != 0 or not os.path.isfile(dst):
-            raise ValueError("Image file could not be decoded.")
-        with open(dst, "rb") as f:
-            return f.read()
+    try:
+        with Image.open(io.BytesIO(data)) as im:
+            mode = "RGBA" if im.mode in ("RGBA", "LA", "P") and "transparency" in im.info or im.mode == "RGBA" else "RGB"
+            out = io.BytesIO()
+            im.convert(mode).save(out, format="PNG")
+            return out.getvalue()
+    except Exception:
+        raise ValueError("Image file could not be decoded.")
 
 
 def validate_image_bytes(data):

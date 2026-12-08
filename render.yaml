@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: visionbench-2-0
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/status
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: VB_AUTO_SEED
+        value: "1"
+      - key: GEMINI_API_KEY
+        sync: false
