@@ -110,13 +110,11 @@ function renderChrome(routeName, title, subtitle, ctaHtml = "") {
 }
 
 // ---------------------------------------------------------------- navigation
-let navIdx = 0;
 $("#nav").innerHTML = NAV_GROUPS.map(g =>
   `<div class="nav-sec">${esc(g.title)}</div>` +
-  g.items.map(([k, n]) => {
-    navIdx += 1;
-    return `<a href="#${k}" data-k="${k}"><span class="n">${String(navIdx).padStart(2, "0")}</span><span class="lbl">${esc(n)}</span><span class="dot" aria-hidden="true"></span></a>`;
-  }).join("")
+  g.items.map(([k, n]) =>
+    `<a href="#${k}" data-k="${k}"><span class="lbl">${esc(n)}</span><span class="dot" aria-hidden="true"></span></a>`
+  ).join("")
 ).join("");
 
 function closeDrawer() {

@@ -80,14 +80,6 @@ body {
 }
 .side nav a:hover { background: rgba(255, 255, 255, 0.55); }
 .side nav a.on { background: #FFFFFF; box-shadow: 0 2px 10px rgba(24, 38, 55, 0.04); }
-.side nav a .n {
-  width: 20px;
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--muted);
-  letter-spacing: -0.078px;
-  flex: none;
-}
 .side nav a .lbl { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .side nav a .dot {
   width: 6px;
